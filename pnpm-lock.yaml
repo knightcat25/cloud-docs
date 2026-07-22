@@ -17,21 +17,6 @@ importers:
 
   packages/client:
     dependencies:
-      '@capacitor/android':
-        specifier: ^8.4.2
-        version: 8.4.2(@capacitor/core@8.4.2)
-      '@capacitor/cli':
-        specifier: ^8.4.2
-        version: 8.4.2(supports-color@8.1.1)
-      '@capacitor/core':
-        specifier: ^8.4.2
-        version: 8.4.2
-      '@capacitor/filesystem':
-        specifier: ^8.1.2
-        version: 8.1.2(@capacitor/core@8.4.2)
-      '@capacitor/share':
-        specifier: ^8.0.1
-        version: 8.0.1(@capacitor/core@8.4.2)
       '@tiptap/extension-character-count':
         specifier: ^2.10.0
         version: 2.27.2(@tiptap/core@2.27.2(@tiptap/pm@2.27.2))(@tiptap/pm@2.27.2)
@@ -66,6 +51,21 @@ importers:
         specifier: ^7.0.0
         version: 7.18.1(react-dom@18.3.1(react@18.3.1))(react@18.3.1)
     devDependencies:
+      '@capacitor/android':
+        specifier: ^8.4.2
+        version: 8.4.2(@capacitor/core@8.4.2)
+      '@capacitor/cli':
+        specifier: ^8.4.2
+        version: 8.4.2(supports-color@8.1.1)
+      '@capacitor/core':
+        specifier: ^8.4.2
+        version: 8.4.2
+      '@capacitor/filesystem':
+        specifier: ^8.1.2
+        version: 8.1.2(@capacitor/core@8.4.2)
+      '@capacitor/share':
+        specifier: ^8.0.1
+        version: 8.0.1(@capacitor/core@8.4.2)
       '@types/react':
         specifier: ^18.3.12
         version: 18.3.31
