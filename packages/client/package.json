@@ -8,6 +8,11 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@capacitor/android": "^8.4.2",
+    "@capacitor/cli": "^8.4.2",
+    "@capacitor/core": "^8.4.2",
+    "@capacitor/filesystem": "^8.1.2",
+    "@capacitor/share": "^8.0.1",
     "@tiptap/extension-character-count": "^2.10.0",
     "@tiptap/extension-font-family": "^2.10.0",
     "@tiptap/extension-highlight": "^2.27.2",
