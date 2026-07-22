@@ -1,0 +1,9 @@
+{
+  "name": "Cloud Docs",
+  "short_name": "Docs",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f9fafb",
+  "theme_color": "#3b82f6",
+  "icons": [{ "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

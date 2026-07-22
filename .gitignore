@@ -1,0 +1,7 @@
+node_modules/
+dist/
+deploy-temp/
+*.tar.gz
+data.db
+*.db.bak
+.env
