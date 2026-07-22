@@ -43,3 +43,23 @@ html[data-eye="2"] .bg-yellow-50, html[data-eye="2"] .bg-yellow-100 { background
 html[data-eye="2"] .hover\\:bg-gray-100:hover { background: #2a2a2a !important; }
 html[data-eye="2"] .hover\\:bg-gray-50:hover { background: #222 !important; }
 html[data-eye="2"] .backdrop-blur { backdrop-filter: none !important; }
+
+/* E-ink mode */
+html[data-eye="3"], html[data-eye="3"] body { background: #fff !important; color: #000 !important; }
+html[data-eye="3"] .bg-white, html[data-eye="3"] .bg-gray-50, html[data-eye="3"] .bg-white\/90 { background: #fff !important; }
+html[data-eye="3"] * { text-shadow: none !important; box-shadow: none !important; border-radius: 0 !important; transition: none !important; animation: none !important; }
+html[data-eye="3"] .rounded-xl, html[data-eye="3"] .rounded-lg, html[data-eye="3"] .rounded-2xl, html[data-eye="3"] .rounded-full { border-radius: 0 !important; }
+html[data-eye="3"] .border, html[data-eye="3"] .border-b, html[data-eye="3"] .border-t, html[data-eye="3"] .border-gray-100, html[data-eye="3"] .border-gray-50, html[data-eye="3"] .border-gray-200 { border-color: #000 !important; border-width: 1px !important; }
+html[data-eye="3"] .tiptap, html[data-eye="3"] .tiptap p, html[data-eye="3"] .tiptap li, html[data-eye="3"] .tiptap h1, html[data-eye="3"] .tiptap h2, html[data-eye="3"] .tiptap h3, html[data-eye="3"] .prose, html[data-eye="3"] .text-gray-800, html[data-eye="3"] .text-gray-600, html[data-eye="3"] .text-gray-500, html[data-eye="3"] .text-gray-400, html[data-eye="3"] .text-gray-700 { color: #000 !important; }
+html[data-eye="3"] .text-blue-600, html[data-eye="3"] .text-blue-500 { color: #000 !important; }
+html[data-eye="3"] .bg-blue-500, html[data-eye="3"] .bg-blue-600 { background: #000 !important; color: #fff !important; }
+html[data-eye="3"] .bg-blue-50 { background: #e5e5e5 !important; }
+html[data-eye="3"] .text-white { color: #fff !important; }
+html[data-eye="3"] .text-green-500 { color: #000 !important; }
+html[data-eye="3"] .text-red-500 { color: #000 !important; }
+html[data-eye="3"] .text-orange-500, html[data-eye="3"] .text-yellow-600 { color: #000 !important; }
+html[data-eye="3"] .text-orange-400 { color: #555 !important; }
+html[data-eye="3"] mark, html[data-eye="3"] [style*="background"], html[data-eye="3"] .bg-yellow-50, html[data-eye="3"] .bg-yellow-100, html[data-eye="3"] .bg-green-50, html[data-eye="3"] .bg-red-50, html[data-eye="3"] .bg-orange-50 { background: #ddd !important; }
+html[data-eye="3"] input, html[data-eye="3"] textarea { color: #000 !important; background: #fff !important; border-color: #000 !important; }
+html[data-eye="3"] input::placeholder { color: #666 !important; }
+html[data-eye="3"] .backdrop-blur { backdrop-filter: none !important; }
