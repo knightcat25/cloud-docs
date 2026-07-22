@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/authpage.tsx","./src/doclistpage.tsx","./src/editorpage.tsx","./src/sharemodal.tsx","./src/api.ts","./src/main.tsx","./src/offline.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/authpage.tsx","./src/doclistpage.tsx","./src/editorpage.tsx","./src/sharemodal.tsx","./src/api.ts","./src/editor-utils.ts","./src/main.tsx","./src/offline.ts"],"version":"5.9.3"}
