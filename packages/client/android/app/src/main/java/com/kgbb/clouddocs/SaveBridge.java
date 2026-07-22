@@ -28,7 +28,7 @@ public class SaveBridge {
             DownloadManager dm = (DownloadManager) ctx.getSystemService(Context.DOWNLOAD_SERVICE);
             dm.addCompletedDownload(fileName, fileName, true, "text/plain", file.getAbsolutePath(), file.length(), true);
             
-            wv.post(() -> wv.loadUrl("javascript:alert('已保存到下载目录: " + fileName + "')"));
+            wv.post(() -> wv.loadUrl("javascript:alert('成功导出：" + fileName + "')"));
         } catch (Exception e) {
             wv.post(() -> wv.loadUrl("javascript:alert('保存失败: " + e.getMessage() + "')"));
         }

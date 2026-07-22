@@ -157,7 +157,7 @@ export default function DocListPage({ user, onLogout }: { user: any; onLogout: (
               <span className="hidden sm:inline">{sortBy === 'opened' ? '最新打开' : '最新编辑'}</span>
             </button>
 
-            <button onClick={createDoc}
+            <button onClick={()=>{const d=document.documentElement;const n=((parseInt(d.getAttribute('data-eye')||'0')||0)+1)%3;d.setAttribute('data-eye',n.toString());localStorage.setItem('eye-mode',n.toString())}} className="p-2 rounded-lg hover:bg-gray-50 text-gray-400 text-xs flex-shrink-0" title="护眼">👁</button>            <button onClick={createDoc}
               className="flex items-center gap-1.5 px-4 py-2 bg-blue-500 text-white rounded-xl text-sm font-medium hover:bg-blue-600 transition-colors flex-shrink-0">
               <Plus size={16} /> <span className="hidden sm:inline">新建</span>
             </button>
