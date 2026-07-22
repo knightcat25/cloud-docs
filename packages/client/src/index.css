@@ -30,3 +30,16 @@ html[data-eye="2"] .text-gray-800 { color: #d1d5db !important; }
 html[data-eye="2"] .text-gray-400 { color: #9ca3af !important; }
 html[data-eye="2"] .border-gray-100, html[data-eye="2"] .border-gray-50, html[data-eye="2"] .border-b { border-color: #2a2a2a !important; }
 html[data-eye="2"] .bg-gray-200 { background: #374151 !important; }
+html[data-eye="2"] .tiptap, html[data-eye="2"] .tiptap p, html[data-eye="2"] .tiptap li, html[data-eye="2"] .prose { color: #e5e7eb !important; }
+html[data-eye="2"] .tiptap h1, html[data-eye="2"] .tiptap h2, html[data-eye="2"] .tiptap h3 { color: #f3f4f6 !important; }
+html[data-eye="2"] input, html[data-eye="2"] textarea { color: #e5e7eb !important; background: transparent !important; }
+html[data-eye="2"] input::placeholder { color: #6b7280 !important; }
+html[data-eye="2"] .text-blue-600 { color: #60a5fa !important; }
+html[data-eye="2"] .text-red-500 { color: #f87171 !important; }
+html[data-eye="2"] .text-green-500 { color: #4ade80 !important; }
+html[data-eye="2"] .text-orange-500, html[data-eye="2"] .text-yellow-600 { color: #fbbf24 !important; }
+html[data-eye="2"] .bg-blue-50 { background: #1e3a5f !important; }
+html[data-eye="2"] .bg-yellow-50, html[data-eye="2"] .bg-yellow-100 { background: #3d3520 !important; }
+html[data-eye="2"] .hover\\:bg-gray-100:hover { background: #2a2a2a !important; }
+html[data-eye="2"] .hover\\:bg-gray-50:hover { background: #222 !important; }
+html[data-eye="2"] .backdrop-blur { backdrop-filter: none !important; }
